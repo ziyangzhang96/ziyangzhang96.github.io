@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://Bigboyzzy.github.io/sitemap.xml
+Sitemap: https://ziyangzhang96.github.io/sitemap.xml
