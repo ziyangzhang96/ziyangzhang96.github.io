@@ -35,7 +35,7 @@ I am currently a Postdoctoral Fellow in the [AWSG](https://wireless.ie.cuhk.edu.
 
 My main research interest is edge computing, embedded intelligence, with a focus on high-performance and energy-efficent edge DNN inference.
 
-- DNN Compilation Optimization ([POS](https://ziyangzhang96.github.io/assets/pdf/POS_IPSN.pdf), [TOP](https://ziyangzhang96.github.io/assets/pdf/TPDS-TOP.pdf), [SparOA](https://ziyangzhang96.github.io/assets/pdf/SparOA.pdf))
+- DNN Compilation Optimization ([POS](https://ziyangzhang96.github.io/assets/pdf/POS_IPSN.pdf), [TOP](https://ziyangzhang96.github.io/assets/pdf/TPDS-TOP.pdf), [Cola](https://ziyangzhang96.github.io/assets/pdf/Cola.pdf), [SparOA](https://ziyangzhang96.github.io/assets/pdf/SparOA.pdf))
 - Task Scheduling and Resource Allocation ([Octopus](https://ziyangzhang96.github.io/assets/pdf/ICSOC.pdf), [BCEdge](https://ziyangzhang96.github.io/assets/pdf/BCEdge_TNSM.pdf), [ECSRL](https://ziyangzhang96.github.io/assets/pdf/ECSRL_SenSys.pdf))
 - Collaborative AI ([DVFO](https://ziyangzhang96.github.io/assets/pdf/DVFO_TMC.pdf), [DynaFilter](https://ziyangzhang96.github.io/assets/pdf/DynaFilter.pdf))
 - Energy-efficient DNN inference ([E4](https://ziyangzhang96.github.io/assets/pdf/AAAI_E4.pdf), [E3](https://ziyangzhang96.github.io/assets/pdf/E3_sensys25.pdf), [EAE](https://ziyangzhang96.github.io/assets/pdf/SECON.pdf), [SparseDVFS](https://ziyangzhang96.github.io/assets/pdf/zhang27sparse.pdf))
